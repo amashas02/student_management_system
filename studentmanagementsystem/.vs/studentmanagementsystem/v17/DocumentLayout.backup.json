@@ -1,0 +1,182 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GUI CW\\studentmanagementsystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|solutionrelative:studentmanagementsystem\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\Addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|solutionrelative:studentmanagementsystem\\Addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\fee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|solutionrelative:studentmanagementsystem\\fee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\studentdetailssearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|solutionrelative:studentmanagementsystem\\studentdetailssearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|d:\\gui cw\\studentmanagementsystem\\studentmanagementsystem\\studentdetailssearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|solutionrelative:studentmanagementsystem\\studentdetailssearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|solutionrelative:studentmanagementsystem\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|solutionrelative:studentmanagementsystem\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\markattendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|solutionrelative:studentmanagementsystem\\markattendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\markAttendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|solutionrelative:studentmanagementsystem\\markAttendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\fee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA559343-2C5B-4A32-AD4B-50B9B12FBCEC}|studentmanagementsystem\\studentmanagementsystem.csproj|solutionrelative:studentmanagementsystem\\fee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Main.cs",
+              "DocumentMoniker": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\Main.cs",
+              "RelativeDocumentMoniker": "studentmanagementsystem\\Main.cs",
+              "ToolTip": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\Main.cs",
+              "RelativeToolTip": "studentmanagementsystem\\Main.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T09:20:40.663Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentDetailsSearch.cs",
+              "DocumentMoniker": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\StudentDetailsSearch.cs",
+              "RelativeDocumentMoniker": "studentmanagementsystem\\StudentDetailsSearch.cs",
+              "ToolTip": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\StudentDetailsSearch.cs",
+              "RelativeToolTip": "studentmanagementsystem\\StudentDetailsSearch.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAIAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T17:42:09.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "fee.cs [Design]",
+              "DocumentMoniker": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\fee.cs",
+              "RelativeDocumentMoniker": "studentmanagementsystem\\fee.cs",
+              "ToolTip": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\fee.cs [Design]",
+              "RelativeToolTip": "studentmanagementsystem\\fee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T12:00:45.819Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentDetailsSearch.cs [Design]",
+              "DocumentMoniker": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\StudentDetailsSearch.cs",
+              "RelativeDocumentMoniker": "studentmanagementsystem\\StudentDetailsSearch.cs",
+              "ToolTip": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\StudentDetailsSearch.cs [Design]",
+              "RelativeToolTip": "studentmanagementsystem\\StudentDetailsSearch.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T15:12:57.823Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Addstudent.cs [Design]",
+              "DocumentMoniker": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\Addstudent.cs",
+              "RelativeDocumentMoniker": "studentmanagementsystem\\Addstudent.cs",
+              "ToolTip": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\Addstudent.cs [Design]",
+              "RelativeToolTip": "studentmanagementsystem\\Addstudent.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T09:19:10.902Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Addstudent.cs",
+              "DocumentMoniker": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\Addstudent.cs",
+              "RelativeDocumentMoniker": "studentmanagementsystem\\Addstudent.cs",
+              "ToolTip": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\Addstudent.cs",
+              "RelativeToolTip": "studentmanagementsystem\\Addstudent.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T09:29:47.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Main.cs [Design]",
+              "DocumentMoniker": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\Main.cs",
+              "RelativeDocumentMoniker": "studentmanagementsystem\\Main.cs",
+              "ToolTip": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\Main.cs [Design]",
+              "RelativeToolTip": "studentmanagementsystem\\Main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T06:49:04.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "markAttendance.cs [Design]",
+              "DocumentMoniker": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\markAttendance.cs",
+              "RelativeDocumentMoniker": "studentmanagementsystem\\markAttendance.cs",
+              "ToolTip": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\markAttendance.cs [Design]",
+              "RelativeToolTip": "studentmanagementsystem\\markAttendance.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T03:16:02.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "markAttendance.cs",
+              "DocumentMoniker": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\markAttendance.cs",
+              "RelativeDocumentMoniker": "studentmanagementsystem\\markAttendance.cs",
+              "ToolTip": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\markAttendance.cs",
+              "RelativeToolTip": "studentmanagementsystem\\markAttendance.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAADEAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T04:34:47.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "fee.cs",
+              "DocumentMoniker": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\fee.cs",
+              "RelativeDocumentMoniker": "studentmanagementsystem\\fee.cs",
+              "ToolTip": "D:\\GUI CW\\studentmanagementsystem\\studentmanagementsystem\\fee.cs",
+              "RelativeToolTip": "studentmanagementsystem\\fee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T14:30:16.173Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

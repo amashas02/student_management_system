@@ -1,0 +1,16 @@
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\bin\Debug\studentmanagementsystem.exe.config
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\bin\Debug\studentmanagementsystem.exe
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\bin\Debug\studentmanagementsystem.pdb
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\obj\Debug\studentmanagementsystem.csproj.AssemblyReference.cache
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\obj\Debug\studentmanagementsystem.Form1.resources
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\obj\Debug\studentmanagementsystem.Properties.Resources.resources
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\obj\Debug\studentmanagementsystem.csproj.GenerateResource.cache
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\obj\Debug\studentmanagementsystem.csproj.CoreCompileInputs.cache
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\obj\Debug\studentmanagementsystem.exe
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\obj\Debug\studentmanagementsystem.pdb
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\obj\Debug\studentmanagementsystem.Main.resources
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\obj\Debug\studentmanagementsystem.Addstudent.resources
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\obj\Debug\studentmanagementsystem.Form2.resources
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\obj\Debug\studentmanagementsystem.markAttendance.resources
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\obj\Debug\studentmanagementsystem.StudentDetailsSearch.resources
+D:\GUI CW\studentmanagementsystem\studentmanagementsystem\obj\Debug\studentmanagementsystem.fee.resources
